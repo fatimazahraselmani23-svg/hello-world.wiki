@@ -1,0 +1,1 @@
+Instructions for exploring the repository: read the README, check the issues, and look at the merged pull request

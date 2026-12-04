@@ -1,0 +1,1 @@
+Steps for contributing: create a branch, make commits, open a pull request, and merge it after review
